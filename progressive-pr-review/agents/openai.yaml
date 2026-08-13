@@ -1,0 +1,4 @@
+interface:
+  display_name: "Progressive PR Review"
+  short_description: "Review pull requests in resumable slices"
+  default_prompt: "Use $progressive-pr-review to review this pull request one behavioral slice at a time."
